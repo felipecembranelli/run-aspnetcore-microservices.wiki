@@ -38,6 +38,9 @@ Minikube is local Kubernetes, focusing on making it easy to learn and develop fo
 
 https://minikube.sigs.k8s.io/docs/start/
 
+After the installation is finished with success, you should be able to see the Minikube pods running like this:
+
+
 ## Create local Registry
 ## Install Istio
 ## Install Lens
